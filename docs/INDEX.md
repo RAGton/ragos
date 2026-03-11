@@ -9,6 +9,7 @@ Se você é novo no projeto, comece por aqui:
 1. **[README.md](../README.md)** - Visão geral do projeto, arquitetura e quick start
 2. **[Guia Rápido](quick-reference.md)** - Comandos essenciais e referência rápida
 3. **[Guia Completo de Adesão ao Domínio](domain-join-golden-image.md)** - Documentação detalhada passo a passo
+4. **[Próximos Passos de Desenvolvimento](next-steps.md)** - Roadmap priorizado com melhorias
 
 ## 🎯 Por Objetivo
 
